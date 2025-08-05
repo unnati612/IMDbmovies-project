@@ -1,1 +1,2 @@
-# IMDbmovies-project
+IMDb Movie Rating Prediction (India)
+This project focuses on predicting IMDb ratings for Indian movies using machine learning. The dataset includes features like duration, release year, votes, and genres. After cleaning and preprocessing the data, a Random Forest Regressor model was trained to predict movie ratings. The model's performance was evaluated using metrics such as MAE, RMSE, and R² Score. Visualizations and feature engineering techniques were applied to improve accuracy and interpretability.
